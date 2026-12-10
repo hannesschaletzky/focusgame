@@ -23,9 +23,9 @@ const Home = ({ color }: InferGetServerSidePropsType<typeof getServerSideProps>)
         content="A 5-second focus game: find the one square in your color, tap it, next board. Play against your friends."
       />
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://focus.hschaletzky.com" />
+      <meta property="og:url" content="https://focus.tzky.dev" />
       {/* Vorschaubild für geteilte Links (public/og.png, 1200 × 630) */}
-      <meta property="og:image" content="https://focus.hschaletzky.com/og.png" />
+      <meta property="og:image" content="https://focus.tzky.dev/og.png" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="Focus: find your color on a board of colored squares" />

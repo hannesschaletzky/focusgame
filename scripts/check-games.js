@@ -1,9 +1,9 @@
 // Prüft gespielte Spiele auf Schummeln. Liest die Datenbank nur, ändert nichts.
 //
 // Auf dem Server (aus diesem Repo heraus):
-//   ssh hschaletzky_com 'cd /opt/infra && docker compose exec -T focus node -' < scripts/check-games.js
+//   ssh tzky 'cd /opt/infra && docker compose exec -T focus node -' < scripts/check-games.js
 //     -> alle als verdächtig markierten Spiele
-//   ssh hschaletzky_com 'cd /opt/infra && docker compose exec -T focus node - Fettfinger' < scripts/check-games.js
+//   ssh tzky 'cd /opt/infra && docker compose exec -T focus node - Fettfinger' < scripts/check-games.js
 //     -> alle Spiele dieses Namens mit Klickverlauf
 // Lokal: DB_PATH=./data/focus.db node scripts/check-games.js [Name]
 const { DatabaseSync } = require("node:sqlite");

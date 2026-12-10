@@ -1,7 +1,7 @@
 A game to practice your focus and compete against your friends.
 Act quick and get the highest points.
 
-**[Play it at focus.hschaletzky.com](https://focus.hschaletzky.com)**
+**[Play it at focus.tzky.dev](https://focus.tzky.dev)**
 
 No screenshots here on purpose: it takes five seconds to understand and five seconds to play.
 Just open the link, pick a name and see if you make it onto the leaderboard.
@@ -28,9 +28,9 @@ on scores or the leaderboard; they are only there to look at:
 
 ```sh
 # all flagged games
-ssh hschaletzky_com 'cd /opt/infra && docker compose exec -T focus node -' < scripts/check-games.js
+ssh tzky 'cd /opt/infra && docker compose exec -T focus node -' < scripts/check-games.js
 # all games of one player, with click timings
-ssh hschaletzky_com 'cd /opt/infra && docker compose exec -T focus node - Fettfinger' < scripts/check-games.js
+ssh tzky 'cd /opt/infra && docker compose exec -T focus node - Fettfinger' < scripts/check-games.js
 ```
 
 ## Development
