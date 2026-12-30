@@ -47,7 +47,7 @@ const Start = ({
   return (
     <>
       <a
-        href="https://github.com/hannesschaletzky/focusgame"
+        href="https://github.com/tzky-dev/focusgame"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed top-4 right-4 z-10 opacity-60 transition-opacity hover:opacity-100"

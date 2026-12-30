@@ -43,5 +43,5 @@ npm test   # server game logic: scoring, time window, leaderboard, migrations
 
 ## Deployment
 
-Pushes to `main` build an image to `ghcr.io/hannesschaletzky/focusgame` and deploy it via
-[hschaletzky-infra](https://github.com/hannesschaletzky/hschaletzky-infra) (service `focus`, volume `/data`).
+Pushes to `main` build an image to `ghcr.io/tzky-dev/focusgame` and deploy it via
+`tzky-infra` (private repo, service `focus`, volume `/data`).
